@@ -5,7 +5,9 @@ Then, ```pip install -r requirements.txt```
 
 ## Migrating Alembic Databases
 
-1) Error with env.py when running "alembic revision --autogenerate"
+1) Make sure you're in the '../COVE/backend' directory. 
+
+2) Error with env.py when running "alembic revision --autogenerate"
 
 ```File "alembic/env.py", line 4, in <module>
    from config import Config
@@ -13,3 +15,10 @@ Then, ```pip install -r requirements.txt```
 ```
 
 To fix, set PYTHONPATH environment variable to '/path/to/COVE/backend' and restart terminal.
+
+3) Can't locate old revision, and '../COVE/backend/alembic/versions' is empty.
+```ERROR [alembic.util.messaging] Can't locate revision identified by '3e085383334b'
+  FAILED: Can't locate revision identified by '3e085383334b'
+```
+
+To fix, go to your database and make clear out the 'alembic_version' table.
