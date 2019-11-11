@@ -14,11 +14,11 @@ Then, ```pip install -r requirements.txt```
    ModuleNotFoundError: No module named 'config'
 ```
 
-To fix, set PYTHONPATH environment variable to '/path/to/COVE/backend' and restart terminal.
+&nbsp;To fix, set PYTHONPATH environment variable to '/path/to/COVE/backend' and restart terminal.
 
 3) Can't locate old revision, and '../COVE/backend/alembic/versions' is empty.
 ```ERROR [alembic.util.messaging] Can't locate revision identified by '3e085383334b'
   FAILED: Can't locate revision identified by '3e085383334b'
 ```
 
-To fix, go to your database and make clear out the 'alembic_version' table.
+&nbsp;To fix, go to your database and clear out the 'alembic_version' table.
