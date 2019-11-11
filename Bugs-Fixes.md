@@ -23,7 +23,7 @@ To fix, set PYTHONPATH environment variable to '/path/to/COVE/backend' and resta
 
 To fix, go to your database and clear out the 'alembic_version' table.
 
-## Errors when running ```Python manage.py run```
+## Errors when running ```python manage.py run```
 ```
 from flask_script import Manager
 ModuleNotFoundError: No module named 'flask_script'
